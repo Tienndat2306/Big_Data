@@ -15,7 +15,7 @@ Mở từng mục để xem cách bắt đầu. Các lệnh trong phần này ch
 
 Phân tích các chuyến taxi New York theo giờ và quãng đường, đối chiếu RDD với DataFrame. Notebook tự tải Parquet và chạy trên Google Colab.
 
-[Hướng dẫn tuần 1](Tuan1/README.md) · [Mở notebook](Tuan1/BTVN1_NguyenTienDat_2001230161.ipynb)
+[Mở thư mục Tuần 1](Tuan1/)
 
 </details>
 
@@ -24,7 +24,7 @@ Phân tích các chuyến taxi New York theo giờ và quãng đường, đối 
 
 Tách từ khóa, làm sạch giao dịch, tính doanh thu và so sánh tài nguyên. Bản báo cáo sử dụng Colab local cho câu 1 và 9.
 
-[Hướng dẫn tuần 2](Tuan2/README.md) · [Notebook](Tuan2/BigData_Tuan2_Colab_2001230161.ipynb) · [Báo cáo](Tuan2/2001230161_NguyenTienDat_Tuan2.pdf)
+[Mở thư mục Tuần 2](Tuan2/)
 
 </details>
 
@@ -39,7 +39,7 @@ powershell -ExecutionPolicy Bypass -File .\Tuan3\run.ps1 2
 powershell -ExecutionPolicy Bypass -File .\Tuan3\run.ps1 3
 ```
 
-[Hướng dẫn tuần 3](Tuan3/README.md) · [Báo cáo](Tuan3/2001230161_NguyenTienDat_Tuan3.docx) · [Minh chứng](Tuan3/ketqua/20261218_204129/)
+[Mở thư mục Tuần 3](Tuan3/)
 
 </details>
 
@@ -52,7 +52,7 @@ Tuần 4 dùng lại HDFS của tuần 3. Bài 4–7 tổng hợp theo tháng, h
 powershell -ExecutionPolicy Bypass -File .\Tuan4\Tuan4.ps1
 ```
 
-[Hướng dẫn tuần 4](Tuan4/README.md) · [Pig Latin](Tuan4/tuan4.pig) · [Báo cáo](Tuan4/2001230161_NguyenTienDat_Tuan3_Tuan4.docx) · [Biểu đồ tháng](Tuan4/doi_chieu/thang.png)
+[Mở thư mục Tuần 4](Tuan4/)
 
 </details>
 
@@ -67,7 +67,7 @@ Set-Location Tuan5
 python app.py local
 ```
 
-[Hướng dẫn tuần 5](Tuan5/README.md) · [Mã nguồn](Tuan5/app.py) · [Báo cáo](Tuan5/2001230161_NguyenTienDat_Tuan4_Tuan5.docx) · [Kết quả so sánh](Tuan5/accuracy.png)
+[Mở thư mục Tuần 5](Tuan5/)
 
 </details>
 
