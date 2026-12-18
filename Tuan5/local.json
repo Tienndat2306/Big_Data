@@ -1,0 +1,83 @@
+{
+  "master": "local[2]",
+  "version": "3.5.3",
+  "app": "local-1797609053029",
+  "models": [
+    {
+      "name": "Decision Tree",
+      "task": "multi",
+      "accuracy": 0.06667731453983719,
+      "fit": 14.493530500003544,
+      "score": 2.7046447999964585
+    },
+    {
+      "name": "Random Forest 20",
+      "task": "multi",
+      "accuracy": 0.06660244668160696,
+      "fit": 36.13501330000145,
+      "score": 4.816613199996937
+    },
+    {
+      "name": "Logistic Regression",
+      "task": "multi",
+      "accuracy": 0.06670726168312928,
+      "fit": 13.112789800004975,
+      "score": 1.2056073999992805
+    },
+    {
+      "name": "Random Forest 100",
+      "task": "multi",
+      "accuracy": 0.0668919357334305,
+      "fit": 169.72418579999794,
+      "score": 24.95342779999919
+    },
+    {
+      "name": "GBT 10",
+      "task": "binary",
+      "accuracy": 0.4985276027882357,
+      "fit": 21.467610200001218,
+      "score": 0.9541193999975803
+    },
+    {
+      "name": "Random Forest 20",
+      "task": "binary",
+      "accuracy": 0.5030379841204756,
+      "fit": 8.108427899998787,
+      "score": 1.0485278999985894
+    }
+  ],
+  "rows": 1000000,
+  "train": 799647,
+  "test": 200353,
+  "multi": {
+    "train": 799647,
+    "test": 200353,
+    "labels": [
+      "Electronics",
+      "Books",
+      "Home & Kitchen",
+      "Grocery",
+      "Computers",
+      "Music",
+      "Toys & Games",
+      "Movies & TV",
+      "Pet Supplies",
+      "Shoes & Jewelry",
+      "Health & Personal Care",
+      "Sports & Outdoors",
+      "Beauty",
+      "Clothing",
+      "Automotive"
+    ],
+    "baseline": 0.06617819548496903
+  },
+  "binary": {
+    "train": 107146,
+    "test": 26827,
+    "labels": [
+      "Books",
+      "Home & Kitchen"
+    ],
+    "baseline": 0.49927312036381255
+  }
+}

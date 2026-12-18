@@ -1,0 +1,130 @@
+hadoop-master
+85 NameNode
+7 Master
+713 Jps
+217 ResourceManager
+157 SecondaryNameNode
+Configured Capacity: 2162202353664 (1.97 TB)
+Present Capacity: 1995031683072 (1.81 TB)
+DFS Remaining: 1995031633920 (1.81 TB)
+DFS Used: 49152 (48 KB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (2):
+
+Name: 172.18.0.3:9866 (bigdata-tuan3-hadoop-slave2-1.bigdata-tuan3_default)
+Hostname: hadoop-slave2
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 24576 (24 KB)
+Non DFS Used: 28592979968 (26.63 GB)
+DFS Remaining: 997515816960 (929.01 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.27%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Fri Dec 18 13:41:33 UTC 2026
+Last Block Report: Fri Dec 18 13:32:19 UTC 2026
+Num of Blocks: 0
+
+
+Name: 172.18.0.4:9866 (bigdata-tuan3-hadoop-slave1-1.bigdata-tuan3_default)
+Hostname: hadoop-slave1
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 24576 (24 KB)
+Non DFS Used: 28592979968 (26.63 GB)
+DFS Remaining: 997515816960 (929.01 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.27%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Fri Dec 18 13:41:34 UTC 2026
+Last Block Report: Fri Dec 18 13:32:19 UTC 2026
+Num of Blocks: 0
+
+
+2026-12-18 13:41:37 INFO  DefaultNoHARMFailoverProxyProvider:64 - Connecting to ResourceManager at hadoop-master/172.18.0.2:8032
+Total Nodes:2
+         Node-Id	     Node-State	Node-Http-Address	Number-of-Running-Containers
+hadoop-slave1:43219	        RUNNING	hadoop-slave1:8042	                           0
+hadoop-slave2:43169	        RUNNING	hadoop-slave2:8042	                           0
+{
+    "url": "spark://hadoop-master:7077",
+    "workers": [
+        {
+            "id": "worker-20261218133229-172.18.0.4-41719",
+            "host": "172.18.0.4",
+            "port": 41719,
+            "webuiaddress": "http://172.18.0.4:8081",
+            "cores": 1,
+            "coresused": 0,
+            "coresfree": 1,
+            "memory": 1024,
+            "memoryused": 0,
+            "memoryfree": 1024,
+            "resources": {},
+            "resourcesused": {},
+            "resourcesfree": {},
+            "state": "ALIVE",
+            "lastheartbeat": 1797601290777
+        },
+        {
+            "id": "worker-20261218133229-172.18.0.3-42089",
+            "host": "172.18.0.3",
+            "port": 42089,
+            "webuiaddress": "http://172.18.0.3:8081",
+            "cores": 1,
+            "coresused": 0,
+            "coresfree": 1,
+            "memory": 1024,
+            "memoryused": 0,
+            "memoryfree": 1024,
+            "resources": {},
+            "resourcesused": {},
+            "resourcesfree": {},
+            "state": "ALIVE",
+            "lastheartbeat": 1797601290791
+        }
+    ],
+    "aliveworkers": 2,
+    "cores": 2,
+    "coresused": 0,
+    "memory": 2048,
+    "memoryused": 0,
+    "resources": [
+        {},
+        {}
+    ],
+    "resourcesused": [
+        {},
+        {}
+    ],
+    "activeapps": [],
+    "completedapps": [],
+    "activedrivers": [],
+    "completeddrivers": [],
+    "status": "ALIVE"
+}

@@ -1,0 +1,2 @@
+*.sh text eol=lf
+wordcount_in.txt text eol=lf

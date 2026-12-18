@@ -1,0 +1,76 @@
+{
+  "master": "spark://127.0.0.1:17077",
+  "version": "3.5.3",
+  "app": "app-20261218225718-0000",
+  "models": [
+    {
+      "name": "Decision Tree",
+      "task": "multi",
+      "accuracy": 0.06667731453983719,
+      "fit": 23.42275030000019,
+      "score": 1.1191091000000597
+    },
+    {
+      "name": "Random Forest 20",
+      "task": "multi",
+      "accuracy": 0.06660244668160696,
+      "fit": 12.083012400005828,
+      "score": 1.5251786000007996
+    },
+    {
+      "name": "Logistic Regression",
+      "task": "multi",
+      "accuracy": 0.06670726168312928,
+      "fit": 12.004457200004254,
+      "score": 2.380463099994813
+    },
+    {
+      "name": "GBT 10",
+      "task": "binary",
+      "accuracy": 0.4985276027882357,
+      "fit": 35.553380299999844,
+      "score": 1.466751200001454
+    },
+    {
+      "name": "Random Forest 20",
+      "task": "binary",
+      "accuracy": 0.5030379841204756,
+      "fit": 7.789396599997417,
+      "score": 0.8358927000008407
+    }
+  ],
+  "rows": 1000000,
+  "train": 799647,
+  "test": 200353,
+  "multi": {
+    "train": 799647,
+    "test": 200353,
+    "labels": [
+      "Electronics",
+      "Books",
+      "Home & Kitchen",
+      "Grocery",
+      "Computers",
+      "Music",
+      "Toys & Games",
+      "Movies & TV",
+      "Pet Supplies",
+      "Shoes & Jewelry",
+      "Health & Personal Care",
+      "Sports & Outdoors",
+      "Beauty",
+      "Clothing",
+      "Automotive"
+    ],
+    "baseline": 0.06617819548496903
+  },
+  "binary": {
+    "train": 107146,
+    "test": 26827,
+    "labels": [
+      "Books",
+      "Home & Kitchen"
+    ],
+    "baseline": 0.49927312036381255
+  }
+}

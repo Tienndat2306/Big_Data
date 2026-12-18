@@ -1,0 +1,57 @@
+{
+  "url": "spark://127.0.0.1:17077",
+  "workers": [
+    {
+      "id": "worker-20261218225629-127.0.0.1-57723",
+      "host": "127.0.0.1",
+      "port": 57723,
+      "webuiaddress": "http://127.0.0.1:18081",
+      "cores": 1,
+      "coresused": 0,
+      "coresfree": 1,
+      "memory": 1024,
+      "memoryused": 0,
+      "memoryfree": 1024,
+      "resources": {},
+      "resourcesused": {},
+      "resourcesfree": {},
+      "state": "ALIVE",
+      "lastheartbeat": 1797609398220
+    },
+    {
+      "id": "worker-20261218225630-127.0.0.1-57725",
+      "host": "127.0.0.1",
+      "port": 57725,
+      "webuiaddress": "http://127.0.0.1:18082",
+      "cores": 1,
+      "coresused": 0,
+      "coresfree": 1,
+      "memory": 1024,
+      "memoryused": 0,
+      "memoryfree": 1024,
+      "resources": {},
+      "resourcesused": {},
+      "resourcesfree": {},
+      "state": "ALIVE",
+      "lastheartbeat": 1797609407522
+    }
+  ],
+  "aliveworkers": 2,
+  "cores": 2,
+  "coresused": 0,
+  "memory": 2048,
+  "memoryused": 0,
+  "resources": [
+    {},
+    {}
+  ],
+  "resourcesused": [
+    {},
+    {}
+  ],
+  "activeapps": [],
+  "completedapps": [],
+  "activedrivers": [],
+  "completeddrivers": [],
+  "status": "ALIVE"
+}

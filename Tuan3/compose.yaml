@@ -1,0 +1,38 @@
+name: bigdata-tuan3
+x-node: &node
+  image: tuan3-lab:3.5.3
+  pull_policy: never
+  init: true
+services:
+  hadoop-master:
+    <<: *node
+    build: .
+    hostname: hadoop-master
+    volumes:
+      - .:/home/hadoopuser/lab:ro
+      - ./dataexpo:/home/hadoopuser/dataexpo
+      - ./ketqua:/home/hadoopuser/ketqua
+      - nn:/storage
+    ports:
+      - "127.0.0.1:9870:9870"
+      - "127.0.0.1:8088:8088"
+      - "127.0.0.1:8080:8080"
+      - "127.0.0.1:4040:4040"
+  hadoop-slave1:
+    <<: *node
+    hostname: hadoop-slave1
+    depends_on: [hadoop-master]
+    volumes:
+      - .:/home/hadoopuser/lab:ro
+      - dn1:/storage
+  hadoop-slave2:
+    <<: *node
+    hostname: hadoop-slave2
+    depends_on: [hadoop-master]
+    volumes:
+      - .:/home/hadoopuser/lab:ro
+      - dn2:/storage
+volumes:
+  nn: {}
+  dn1: {}
+  dn2: {}

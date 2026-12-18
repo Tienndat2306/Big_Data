@@ -1,0 +1,26 @@
+[
+  {
+    "id": "driver",
+    "hostPort": "127.0.0.1:50081",
+    "totalCores": 0,
+    "completedTasks": 0,
+    "failedTasks": 0,
+    "isActive": true
+  },
+  {
+    "id": "1",
+    "hostPort": "127.0.0.1:64501",
+    "totalCores": 1,
+    "completedTasks": 223,
+    "failedTasks": 0,
+    "isActive": true
+  },
+  {
+    "id": "0",
+    "hostPort": "127.0.0.1:64495",
+    "totalCores": 1,
+    "completedTasks": 311,
+    "failedTasks": 0,
+    "isActive": true
+  }
+]

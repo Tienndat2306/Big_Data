@@ -1,0 +1,22 @@
+services:
+  bigdata-lab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: bigdata-kiemtra-pyspark:3.5.3
+    container_name: bigdata-kiemtra
+    # Cố định tài nguyên phần cứng cho đo hiệu năng (giữ nguyên suốt bài kiểm tra)
+    cpus: 2.0
+    mem_limit: 4g
+    mem_reservation: 2g
+    ports:
+      - "127.0.0.1:8888:8888"   # JupyterLab / Jupyter Notebook
+      - "127.0.0.1:4040:4040"   # Spark Web UI (khi SparkSession đang chạy)
+    volumes:
+      - ./data:/workspace/data
+      - ./notebooks:/workspace/notebooks
+      - ./output:/workspace/output
+      - ./results:/workspace/results
+    environment:
+      - SPARK_LOCAL_IP=127.0.0.1
+    restart: unless-stopped
